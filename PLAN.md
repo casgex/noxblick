@@ -1,6 +1,6 @@
 # Noxblick: plan
 
-Plan of 2026-12-28. Step 1 is done. Each step is tried out before the next one starts.
+Plan of 2026-12-28. Steps 1 and 2 are done. Each step is tried out before the next one starts.
 
 **Goal:** you approve your browser and editor extensions once. After that, the tool tells you in plain words when one of them changes.
 
@@ -17,7 +17,7 @@ Plan of 2026-12-28. Step 1 is done. Each step is tried out before the next one s
 ## Steps
 
 1. **Read (done).** A terminal command lists all extensions in Brave, Firefox and VS Code, with what each one may do in plain words.
-2. **Compare.** Save what was approved and show what changed since. Test with made-up harmless and suspicious updates.
+2. **Compare (done).** Save what was approved and show what changed since. Test with made-up harmless and suspicious updates.
 3. **Window.** A list with green, yellow and red, an Approve button, an icon next to the clock and a notification.
 
 **Later:** Chrome, Chromium and other editors; an online publisher check, off by default, because it tells the store what is installed; AI add-ons (agent skills, hooks, MCP servers).
